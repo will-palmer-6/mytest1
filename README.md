@@ -1,2 +1,4 @@
-# mytest1
-My test repository for the activity
+# MY TEST
+My test repository for the activity :)
+
+Winter Institute Practice
